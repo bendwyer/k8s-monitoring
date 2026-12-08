@@ -18,7 +18,7 @@
           "subdir": "grafana-mixin"
         }
       },
-      "version": "be2055857ec27be8ac5a440ff483d6a6fb129aaf",
+      "version": "91d279b5f9b0ff4c0a18824e1665da5a55cbd559",
       "sum": "sRjOJwJhhkCDmMQls7clo/csVix/b47W+Wc3YCzn64Y="
     },
     {
@@ -88,7 +88,7 @@
           "subdir": "common-lib"
         }
       },
-      "version": "05c398b4b1686af45bbf63913897688557c30671",
+      "version": "86cfd8aa5a6a0d9a153d6b1f7f837f49ab1701e9",
       "sum": "XqB8/K3tNkihU7UAMVGcKqxuE9BSWDRzHYU2CDRvhS8="
     },
     {
@@ -98,7 +98,7 @@
           "subdir": "grafana-builder"
         }
       },
-      "version": "05c398b4b1686af45bbf63913897688557c30671",
+      "version": "86cfd8aa5a6a0d9a153d6b1f7f837f49ab1701e9",
       "sum": "FqEJAICz9T90PMJLW8i4HXazyWQPNzi68A8UauXa7GQ="
     },
     {
@@ -108,7 +108,7 @@
           "subdir": "logs-lib"
         }
       },
-      "version": "05c398b4b1686af45bbf63913897688557c30671",
+      "version": "86cfd8aa5a6a0d9a153d6b1f7f837f49ab1701e9",
       "sum": "rgzaIMC4Gujx86mPdsVfQnzSfxzfuCg/sZPrDJBV3bU="
     },
     {
@@ -118,7 +118,7 @@
           "subdir": "logs-lib/"
         }
       },
-      "version": "05c398b4b1686af45bbf63913897688557c30671",
+      "version": "86cfd8aa5a6a0d9a153d6b1f7f837f49ab1701e9",
       "sum": "rgzaIMC4Gujx86mPdsVfQnzSfxzfuCg/sZPrDJBV3bU="
     },
     {
@@ -128,7 +128,7 @@
           "subdir": "logs-lib/logs"
         }
       },
-      "version": "05c398b4b1686af45bbf63913897688557c30671",
+      "version": "86cfd8aa5a6a0d9a153d6b1f7f837f49ab1701e9",
       "sum": "GkY3L75913fiYk9+Rq/R1JEaHEwkFrtvufIWhJZ6MP8="
     },
     {
@@ -138,7 +138,7 @@
           "subdir": "mixin-utils"
         }
       },
-      "version": "05c398b4b1686af45bbf63913897688557c30671",
+      "version": "86cfd8aa5a6a0d9a153d6b1f7f837f49ab1701e9",
       "sum": "pdZBifAdc1FjwhKRZIpSF/Hi2C9P9nsExGJxgxNHGRk="
     },
     {
@@ -168,8 +168,8 @@
           "subdir": "operations/mimir-mixin"
         }
       },
-      "version": "2b91c6167f9b1185f5aa6f653b687edbec9f6698",
-      "sum": "0lXIZ4maDA9MtuMHtbsNc56Leg/LSpUfVGO9QVJQzJ0="
+      "version": "d1b2623f5e8bcda269a144be7d436f616b68a703",
+      "sum": "2c9By8Xu6iGHp0XwZdujN1iXZCSmctNO+HWszRQ6GtY="
     },
     {
       "source": {
@@ -228,7 +228,7 @@
           "subdir": "jsonnet/kube-prometheus/lib"
         }
       },
-      "version": "eb634f11cb010586b5a79f3c10c4ceedd4494696",
+      "version": "40d2b5f2c6a308411dd014636640018e1a45288a",
       "sum": "tsn75/8V/6q9t7WjpJLTt2FlgAxTy2D/Q18BdcYV6Ao="
     },
     {
