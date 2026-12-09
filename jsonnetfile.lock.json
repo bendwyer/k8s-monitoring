@@ -38,7 +38,7 @@
           "subdir": "gen/grafonnet-latest"
         }
       },
-      "version": "8de2f3c83a38f68085c239df979f57d8dfdb7588",
+      "version": "9a6e66996469878e12275a44edc13418eb745320",
       "sum": "djejYCGNdtWsAd39+cHU1QNBIUKePhUyY4QNZt7XO4o="
     },
     {
@@ -48,7 +48,7 @@
           "subdir": "gen/grafonnet-v11.0.0"
         }
       },
-      "version": "8de2f3c83a38f68085c239df979f57d8dfdb7588",
+      "version": "9a6e66996469878e12275a44edc13418eb745320",
       "sum": "0BvzR0i4bS4hc2O3xDv6i9m52z7mPrjvqxtcPrGhynA="
     },
     {
@@ -58,7 +58,7 @@
           "subdir": "gen/grafonnet-v11.4.0"
         }
       },
-      "version": "8de2f3c83a38f68085c239df979f57d8dfdb7588",
+      "version": "9a6e66996469878e12275a44edc13418eb745320",
       "sum": "aVAX09paQYNOoCSKVpuk1exVIyBoMt/C50QJI+Q/3nA="
     },
     {
@@ -68,7 +68,7 @@
           "subdir": "gen/grafonnet-v13.0.0"
         }
       },
-      "version": "8de2f3c83a38f68085c239df979f57d8dfdb7588",
+      "version": "9a6e66996469878e12275a44edc13418eb745320",
       "sum": "hZfIVja9O6czp3Pg8fzqmN891FLz8nPvy2IJND5qlGw="
     },
     {
@@ -168,8 +168,8 @@
           "subdir": "operations/mimir-mixin"
         }
       },
-      "version": "d1b2623f5e8bcda269a144be7d436f616b68a703",
-      "sum": "2c9By8Xu6iGHp0XwZdujN1iXZCSmctNO+HWszRQ6GtY="
+      "version": "f31fb829223ea1eb89c7b356dd33f75521837278",
+      "sum": "qAX3H2VIu2I/VKg2n5fZQIOkYa1PCx21ViOXPDdkkzI="
     },
     {
       "source": {
@@ -218,7 +218,7 @@
           "subdir": "jsonnet/kube-state-metrics-mixin"
         }
       },
-      "version": "4ffeda2ef866b0fef372849825a803296483b336",
+      "version": "becffa45e3a07ae71a8eda597732ee7a907d96fd",
       "sum": "qclI7LwucTjBef3PkGBkKxF0mfZPbHnn4rlNWKGtR4c="
     },
     {
