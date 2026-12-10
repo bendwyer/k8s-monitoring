@@ -8,7 +8,7 @@
           "subdir": "operations/alloy-mixin"
         }
       },
-      "version": "3e1d273630813f778e360861019193863ab91b2e",
+      "version": "0fa97b293b92927a6003e28ad6643b4ad3cf614f",
       "sum": "mI/Q0gc4Uf7+UQaTBEgpkVUkg2bBeWpNWRlcRNISH/U="
     },
     {
@@ -88,7 +88,7 @@
           "subdir": "common-lib"
         }
       },
-      "version": "86cfd8aa5a6a0d9a153d6b1f7f837f49ab1701e9",
+      "version": "477d478e07ec8c89bd41ef5ece8431255e6fda06",
       "sum": "XqB8/K3tNkihU7UAMVGcKqxuE9BSWDRzHYU2CDRvhS8="
     },
     {
@@ -98,7 +98,7 @@
           "subdir": "grafana-builder"
         }
       },
-      "version": "86cfd8aa5a6a0d9a153d6b1f7f837f49ab1701e9",
+      "version": "477d478e07ec8c89bd41ef5ece8431255e6fda06",
       "sum": "FqEJAICz9T90PMJLW8i4HXazyWQPNzi68A8UauXa7GQ="
     },
     {
@@ -108,7 +108,7 @@
           "subdir": "logs-lib"
         }
       },
-      "version": "86cfd8aa5a6a0d9a153d6b1f7f837f49ab1701e9",
+      "version": "477d478e07ec8c89bd41ef5ece8431255e6fda06",
       "sum": "rgzaIMC4Gujx86mPdsVfQnzSfxzfuCg/sZPrDJBV3bU="
     },
     {
@@ -118,7 +118,7 @@
           "subdir": "logs-lib/"
         }
       },
-      "version": "86cfd8aa5a6a0d9a153d6b1f7f837f49ab1701e9",
+      "version": "477d478e07ec8c89bd41ef5ece8431255e6fda06",
       "sum": "rgzaIMC4Gujx86mPdsVfQnzSfxzfuCg/sZPrDJBV3bU="
     },
     {
@@ -128,7 +128,7 @@
           "subdir": "logs-lib/logs"
         }
       },
-      "version": "86cfd8aa5a6a0d9a153d6b1f7f837f49ab1701e9",
+      "version": "477d478e07ec8c89bd41ef5ece8431255e6fda06",
       "sum": "GkY3L75913fiYk9+Rq/R1JEaHEwkFrtvufIWhJZ6MP8="
     },
     {
@@ -138,7 +138,7 @@
           "subdir": "mixin-utils"
         }
       },
-      "version": "86cfd8aa5a6a0d9a153d6b1f7f837f49ab1701e9",
+      "version": "477d478e07ec8c89bd41ef5ece8431255e6fda06",
       "sum": "pdZBifAdc1FjwhKRZIpSF/Hi2C9P9nsExGJxgxNHGRk="
     },
     {
@@ -168,8 +168,8 @@
           "subdir": "operations/mimir-mixin"
         }
       },
-      "version": "f31fb829223ea1eb89c7b356dd33f75521837278",
-      "sum": "qAX3H2VIu2I/VKg2n5fZQIOkYa1PCx21ViOXPDdkkzI="
+      "version": "1ec54260c775ab6cff55684285f012ea5a846c18",
+      "sum": "rx0dxQ/amNfHhTEWdpsD8Ny2ehChwQ7/bQfZOQ83Ano="
     },
     {
       "source": {
