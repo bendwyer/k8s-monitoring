@@ -8,8 +8,8 @@
           "subdir": "operations/alloy-mixin"
         }
       },
-      "version": "0fa97b293b92927a6003e28ad6643b4ad3cf614f",
-      "sum": "mI/Q0gc4Uf7+UQaTBEgpkVUkg2bBeWpNWRlcRNISH/U="
+      "version": "79c9f9a8a312938a5652662fea82b92b7e69f752",
+      "sum": "Dq9KCIHZk3UARrPJ0AXb8OaoQyNkMbDVPiQW1ytgnw4="
     },
     {
       "source": {
@@ -88,7 +88,7 @@
           "subdir": "common-lib"
         }
       },
-      "version": "28f0965f21ed459a5ac886274a713f7ce4fba237",
+      "version": "84c64a7195f7f9ea617dd2dd8dd98efed816fd08",
       "sum": "XqB8/K3tNkihU7UAMVGcKqxuE9BSWDRzHYU2CDRvhS8="
     },
     {
@@ -98,7 +98,7 @@
           "subdir": "grafana-builder"
         }
       },
-      "version": "28f0965f21ed459a5ac886274a713f7ce4fba237",
+      "version": "84c64a7195f7f9ea617dd2dd8dd98efed816fd08",
       "sum": "FqEJAICz9T90PMJLW8i4HXazyWQPNzi68A8UauXa7GQ="
     },
     {
@@ -108,7 +108,7 @@
           "subdir": "logs-lib"
         }
       },
-      "version": "28f0965f21ed459a5ac886274a713f7ce4fba237",
+      "version": "84c64a7195f7f9ea617dd2dd8dd98efed816fd08",
       "sum": "rgzaIMC4Gujx86mPdsVfQnzSfxzfuCg/sZPrDJBV3bU="
     },
     {
@@ -118,7 +118,7 @@
           "subdir": "logs-lib/"
         }
       },
-      "version": "28f0965f21ed459a5ac886274a713f7ce4fba237",
+      "version": "84c64a7195f7f9ea617dd2dd8dd98efed816fd08",
       "sum": "rgzaIMC4Gujx86mPdsVfQnzSfxzfuCg/sZPrDJBV3bU="
     },
     {
@@ -128,7 +128,7 @@
           "subdir": "logs-lib/logs"
         }
       },
-      "version": "28f0965f21ed459a5ac886274a713f7ce4fba237",
+      "version": "84c64a7195f7f9ea617dd2dd8dd98efed816fd08",
       "sum": "GkY3L75913fiYk9+Rq/R1JEaHEwkFrtvufIWhJZ6MP8="
     },
     {
@@ -138,7 +138,7 @@
           "subdir": "mixin-utils"
         }
       },
-      "version": "28f0965f21ed459a5ac886274a713f7ce4fba237",
+      "version": "84c64a7195f7f9ea617dd2dd8dd98efed816fd08",
       "sum": "pdZBifAdc1FjwhKRZIpSF/Hi2C9P9nsExGJxgxNHGRk="
     },
     {
@@ -168,8 +168,8 @@
           "subdir": "operations/mimir-mixin"
         }
       },
-      "version": "8fc552493410f08c3b1692b92fd96ccd0dcb75d2",
-      "sum": "Mdz4Gap3+9MvWTH0kDw7y4ESTXxuRjZSGUYqqUQRcAA="
+      "version": "b2f49ea4bf4924de6860330be7fcec804b204eb8",
+      "sum": "n1I6gshlz+uQe0HNvwD2oW939jVZ9pbJZyJs4lnJC4M="
     },
     {
       "source": {
@@ -228,7 +228,7 @@
           "subdir": "jsonnet/kube-prometheus/lib"
         }
       },
-      "version": "40d2b5f2c6a308411dd014636640018e1a45288a",
+      "version": "cc1aafc05ae62599e8e95e928f6459c0f8f0523d",
       "sum": "tsn75/8V/6q9t7WjpJLTt2FlgAxTy2D/Q18BdcYV6Ao="
     },
     {
